@@ -1,0 +1,26 @@
+\chapter{Objetivo}
+
+\section{Objetivo General}
+El objetivo general de este proyecto es implementar y validar un modelo de gestión dinámica y aislamiento de memoria para la región DTCM (\textit{Data Tightly Coupled Memory}) en un microcontrolador de arquitectura ARM Cortex-M7, mediante la modificación de los \textit{linker scripts} del sistema operativo NuttX y el desarrollo de un asignador explícito de memoria rápida (\textit{Opt-In Fast Pool}) con soporte para alineación de punteros, con el propósito de erradicar de forma absoluta las excepciones de hardware (\textit{Hard Faults}) por conflicto de DMA periférico y modelar estadísticamente la minimización del \textit{jitter} computacional en los lazos de control de actitud del ecosistema de vuelo PX4 Autopilot.
+
+A continuación, se desglosa la articulación formal de este objetivo en respuesta a los lineamientos institucionales:
+
+\begin{itemize}
+    \item \textbf{¿Qué se va a hacer?:} Desarrollar un modelo de aislamiento y un mecanismo de asignación dinámica explícita de memoria en la región de acoplamiento estrecho (DTCM).
+    \item \textbf{¿Cómo se va a hacer?:} A través de la reconfiguración del mapa de memoria en los archivos del enlazador (\texttt{.lds}) del kernel de NuttX, la exclusión de la DTCM del pool anónimo general (\textit{anonymous heap}), la programación en C++ de una interfaz de asignación segura (\texttt{FastAllocated}) y la inyección de este pool en los módulos críticos de CPU dentro de PX4.
+    \item \textbf{¿Para qué se va a hacer?:} Para suprimir las fallas catastróficas de bus provocadas por las transferencias asíncronas de periféricos como el IDMA de la tarjeta SDMMC, garantizando un entorno determinista de ejecución de tiempo real que reduzca la varianza en el tiempo de ciclo de los algoritmos de navegación.
+\end{itemize}
+
+\section{Objetivos Específicos}
+Para asegurar la consecución del objetivo general, el proyecto se divide en las siguientes metas técnicas secuenciales:
+
+{\sloppy 
+\begin{enumerate}
+    \item \textbf{Auditoría del Kernel y Mapa de Memoria:} Identificar las directivas de configuración en el firmware de PX4 y NuttX que integran de forma anónima la DTCM en el \textit{kernel heap}, deshabilitando la asignación automática mediante la bandera \texttt{STM32H7\_DTCMEXCLUDE=y} para las variantes de tarjetas basadas en STM32H7.
+    \item \textbf{Desarrollo del Asignador Dinámico Explicito:} Desarrollar las funciones \texttt{px4\_fast\_malloc} y \texttt{px4\_fast\_free}, corrigiendo las deficiencias de alineación del puntero en bloques mayores a 16 bytes mediante una implementación matemática robusta de \texttt{memalign} para evitar accesos desalineados del procesador.
+    \item \textbf{Mecanismo de Desbordamiento Seguro (\textit{Fallback}):} Programar e integrar una lógica de asignación transparente que redirija las peticiones de memoria hacia la SRAM común del sistema en caso de que el pool rápido de 128 KB de la DTCM se agote, previniendo condiciones de desbordamiento críticas.
+    \item \textbf{Migración de Módulos Matemáticos Críticos:} Reubicar las estructuras de datos orientadas puramente a operaciones de CPU correspondientes al Filtro de Kalman Extendido (EKF2) y al módulo de análisis frecuencial de vibraciones (GyroFFT), forzando su instanciación dentro del pool DTCM aislado.
+    \item \textbf{Evaluación y Hardening de Enlazadores:} Modificar los \textit{linker scripts} del cargador de arranque (\texttt{bootloader\_script.lds}) para eliminar las regiones inactivas de ITCM y DTCM, asegurando que cualquier intento accidental de colocar datos de escaneo de memoria Flash (como el \textit{ECC scrub}) resulte en un error de compilación en lugar de un fallo latente en hardware.
+    \item \textbf{Validación Estadística de Rendimiento:} Diseñar un entorno de instrumentación experimental sobre la tarjeta de desarrollo Nucleo-H753ZI para inyectar tráfico masivo de periféricos de DMA y medir el conteo de ciclos de reloj de la CPU, recolectando datos suficientes para el modelado de la distribución de densidad probabilística del \textit{jitter}.
+\end{enumerate}
+} 

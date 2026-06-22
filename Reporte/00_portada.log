@@ -1,0 +1,585 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.11.14)  21 JUN 2026 21:41
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**00_portada.tex
+(./00_portada.tex
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-22>
+
+! LaTeX Error: Environment titlepage undefined.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1 \begin{titlepage}
+                     
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+! LaTeX Error: Missing \begin{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.7     {\bfseries U
+                    NIVERSIDAD AERONÁUTICA EN QUERÉTARO} \\[1.5cm]
+You're in trouble here.  Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+Overfull \hbox (117.75003pt too wide) in paragraph at lines 7--7
+ []\OT1/cmr/bx/n/14.4 UNIVERSIDAD 
+ []
+
+
+Overfull \hbox (125.24997pt too wide) in paragraph at lines 7--7
+ \OT1/cmr/bx/n/14.4 AERON[]AUTICA 
+ []
+
+
+Overfull \hbox (23.3pt too wide) in paragraph at lines 7--7
+ \OT1/cmr/bx/n/14.4 EN 
+ []
+
+
+Overfull \hbox (103.91661pt too wide) in paragraph at lines 7--7
+ \OT1/cmr/bx/n/14.4 QUER[]ETARO 
+ []
+
+
+LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <13> not available
+(Font)              size <12> substituted on input line 10.
+
+
+! LaTeX Error: Missing \begin{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10     {\fontsize{13}{19.5}\selectfont "
+                                          Innovación educativa para el desa...
+
+You're in trouble here.  Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+Overfull \hbox (61.02992pt too wide) in paragraph at lines 10--10
+ []\OT1/cmr/m/n/12 "Innovaci^^Son 
+ []
+
+
+Overfull \hbox (15.6665pt too wide) in paragraph at lines 10--10
+ \OT1/cmr/m/n/12 ed- 
+ []
+
+
+Overfull \hbox (21.54144pt too wide) in paragraph at lines 10--10
+ \OT1/cmr/m/n/12 uca- 
+ []
+
+
+Overfull \hbox (19.25674pt too wide) in paragraph at lines 10--10
+ \OT1/cmr/m/n/12 tiva 
+ []
+
+
+Overfull \hbox (22.84698pt too wide) in paragraph at lines 10--10
+ \OT1/cmr/m/n/12 para 
+ []
+
+
+Overfull \hbox (8.48602pt too wide) in paragraph at lines 10--10
+ \OT1/cmr/m/n/12 el 
+ []
+
+
+Overfull \hbox (15.6665pt too wide) in paragraph at lines 10--10
+ \OT1/cmr/m/n/12 de- 
+ []
+
+
+Overfull \hbox (18.99564pt too wide) in paragraph at lines 10--10
+ \OT1/cmr/m/n/12 sar- 
+ []
+
+
+Overfull \hbox (22.84698pt too wide) in paragraph at lines 10--10
+ \OT1/cmr/m/n/12 rollo 
+ []
+
+
+Overfull \hbox (11.74988pt too wide) in paragraph at lines 10--10
+ \OT1/cmr/m/n/12 de 
+ []
+
+
+Overfull \hbox (45.6898pt too wide) in paragraph at lines 10--10
+ \OT1/cmr/m/n/12 M^^Sexico." 
+ []
+
+
+! LaTeX Error: Missing \begin{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13     {\bfseries M
+                     ODELADO ESTADÍSTICO DEL JITTER EN PX4: GESTIÓN DETERM...
+
+You're in trouble here.  Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+Overfull \hbox (97.13329pt too wide) in paragraph at lines 13--13
+ []\OT1/cmr/bx/n/14.4 MODELADO 
+ []
+
+
+Overfull \hbox (25.03331pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 ES- 
+ []
+
+
+Overfull \hbox (90.76659pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 TAD[]ISTICO 
+ []
+
+
+Overfull \hbox (32.78333pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 DEL 
+ []
+
+
+Overfull \hbox (31.06665pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 JIT- 
+ []
+
+
+Overfull \hbox (33.98332pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 TER 
+ []
+
+
+Overfull \hbox (23.3pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 EN 
+ []
+
+
+Overfull \hbox (35.89998pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 PX4: 
+ []
+
+
+Overfull \hbox (74.49994pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 GESTI[]ON 
+ []
+
+
+Overfull \hbox (28.45pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 DE- 
+ []
+
+
+Overfull \hbox (39.38332pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 TER- 
+ []
+
+
+Overfull \hbox (39.46667pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 MIN- 
+ []
+
+
+Overfull \hbox (37.1833pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 ISTA 
+ []
+
+
+Overfull \hbox (23.05pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 DE 
+ []
+
+
+Overfull \hbox (58.9333pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 MEMO- 
+ []
+
+
+Overfull \hbox (30.35002pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 RIA 
+ []
+
+
+Overfull \hbox (50.74997pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 DTCM 
+ []
+
+
+Overfull \hbox (23.3pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 EN 
+ []
+
+
+Overfull \hbox (29.71667pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 AR- 
+ []
+
+
+Overfull \hbox (36.04999pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 QUI- 
+ []
+
+
+Overfull \hbox (38.99995pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 TEC- 
+ []
+
+
+Overfull \hbox (57.03333pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 TURAS 
+ []
+
+
+Overfull \hbox (74.13327pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 CORTEX- 
+ []
+
+
+Overfull \hbox (23.46666pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 M7 
+ []
+
+
+Overfull \hbox (31.4pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 ME- 
+ []
+
+
+Overfull \hbox (23.85pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 DI- 
+ []
+
+
+Overfull \hbox (46.79999pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 ANTE 
+ []
+
+
+Overfull \hbox (25.11668pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 UN 
+ []
+
+
+Overfull \hbox (39.89995pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 OPT- 
+ []
+
+
+Overfull \hbox (18.70001pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 IN 
+ []
+
+
+Overfull \hbox (40.88329pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 FAST 
+ []
+
+
+Overfull \hbox (45.13327pt too wide) in paragraph at lines 13--13
+ \OT1/cmr/bx/n/14.4 POOL 
+ []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+! LaTeX Error: The font size command \normalsize is not defined:
+               there is probably something wrong with the class file.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 ...CORTEX-M7 MEDIANTE UN OPT-IN FAST POOL} \\
+                                                  [2.0cm]
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+[1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}]
+
+! LaTeX Error: Missing \begin{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.17     {\bfseries D
+                     RONECODE FOUNDATION / PX4 AUTOPILOT} \\[2.0cm]
+You're in trouble here.  Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+Overfull \hbox (106.43327pt too wide) in paragraph at lines 17--17
+ []\OT1/cmr/bx/n/14.4 DRONECODE 
+ []
+
+
+Overfull \hbox (52.41663pt too wide) in paragraph at lines 17--17
+ \OT1/cmr/bx/n/14.4 FOUN- 
+ []
+
+
+Overfull \hbox (29.59999pt too wide) in paragraph at lines 17--17
+ \OT1/cmr/bx/n/14.4 DA- 
+ []
+
+
+Overfull \hbox (42.1333pt too wide) in paragraph at lines 17--17
+ \OT1/cmr/bx/n/14.4 TION 
+ []
+
+
+Overfull \hbox (8.09999pt too wide) in paragraph at lines 17--17
+ \OT1/cmr/bx/n/14.4 / 
+ []
+
+
+Overfull \hbox (31.4pt too wide) in paragraph at lines 17--17
+ \OT1/cmr/bx/n/14.4 PX4 
+ []
+
+
+Overfull \hbox (29.63333pt too wide) in paragraph at lines 17--17
+ \OT1/cmr/bx/n/14.4 AU- 
+ []
+
+
+Overfull \hbox (45.93329pt too wide) in paragraph at lines 17--17
+ \OT1/cmr/bx/n/14.4 TOPI- 
+ []
+
+
+Overfull \hbox (33.16661pt too wide) in paragraph at lines 17--17
+ \OT1/cmr/bx/n/14.4 LOT 
+ []
+
+
+! LaTeX Error: Missing \begin{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.20     T
+          rabajo Profesional para obtener el Título de Ingeniero en Electr�...
+
+You're in trouble here.  Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+Overfull \hbox (48.56604pt too wide) in paragraph at lines 20--20
+ []\OT1/cmr/m/n/14.4 Trabajo 
+ []
+
+
+Overfull \hbox (26.82634pt too wide) in paragraph at lines 20--20
+ \OT1/cmr/m/n/14.4 Pro- 
+ []
+
+
+Overfull \hbox (15.2748pt too wide) in paragraph at lines 20--20
+ \OT1/cmr/m/n/14.4 fe- 
+ []
+
+
+Overfull \hbox (35.32788pt too wide) in paragraph at lines 20--20
+ \OT1/cmr/m/n/14.4 sional 
+ []
+
+
+Overfull \hbox (27.41632pt too wide) in paragraph at lines 20--20
+ \OT1/cmr/m/n/14.4 para 
+ []
+
+
+Overfull \hbox (46.21608pt too wide) in paragraph at lines 20--20
+ \OT1/cmr/m/n/14.4 obtener 
+ []
+
+
+Overfull \hbox (10.1832pt too wide) in paragraph at lines 20--20
+ \OT1/cmr/m/n/14.4 el 
+ []
+
+
+Overfull \hbox (38.38284pt too wide) in paragraph at lines 20--20
+ \OT1/cmr/m/n/14.4 T^^S^^Ptulo 
+ []
+
+
+Overfull \hbox (14.09982pt too wide) in paragraph at lines 20--20
+ \OT1/cmr/m/n/14.4 de 
+ []
+
+
+Overfull \hbox (17.6198pt too wide) in paragraph at lines 20--20
+ \OT1/cmr/m/n/14.4 In- 
+ []
+
+
+Overfull \hbox (18.01643pt too wide) in paragraph at lines 20--20
+ \OT1/cmr/m/n/14.4 ge- 
+ []
+
+
+Overfull \hbox (30.5496pt too wide) in paragraph at lines 20--20
+ \OT1/cmr/m/n/14.4 niero 
+ []
+
+
+Overfull \hbox (14.09982pt too wide) in paragraph at lines 20--20
+ \OT1/cmr/m/n/14.4 en 
+ []
+
+
+Overfull \hbox (69.1258pt too wide) in paragraph at lines 20--20
+ \OT1/cmr/m/n/14.4 Electr^^Sonica 
+ []
+
+
+Overfull \hbox (7.44157pt too wide) in paragraph at lines 20--20
+ \OT1/cmr/m/n/14.4 y 
+ []
+
+
+Overfull \hbox (22.01138pt too wide) in paragraph at lines 20--20
+ \OT1/cmr/m/n/14.4 Sis- 
+ []
+
+
+Overfull \hbox (36.11122pt too wide) in paragraph at lines 20--20
+ \OT1/cmr/m/n/14.4 temas 
+ []
+
+
+Overfull \hbox (14.09982pt too wide) in paragraph at lines 20--20
+ \OT1/cmr/m/n/14.4 de 
+ []
+
+
+Overfull \hbox (29.7663pt too wide) in paragraph at lines 20--20
+ \OT1/cmr/m/n/14.4 Con- 
+ []
+
+
+Overfull \hbox (21.93304pt too wide) in paragraph at lines 20--20
+ \OT1/cmr/m/n/14.4 trol 
+ []
+
+
+Overfull \hbox (14.09982pt too wide) in paragraph at lines 20--20
+ \OT1/cmr/m/n/14.4 de 
+ []
+
+
+Overfull \hbox (41.90283pt too wide) in paragraph at lines 20--20
+ \OT1/cmr/m/n/14.4 Aeron- 
+ []
+
+
+Overfull \hbox (25.53635pt too wide) in paragraph at lines 20--20
+ \OT1/cmr/m/n/14.4 aves 
+ []
+
+
+! LaTeX Error: Missing \begin{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.23     {\bfseries A
+                     GUSTÍN CARLOS GODOY NÚÑEZ} \\[3.0cm]
+You're in trouble here.  Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+Overfull \hbox (75.9333pt too wide) in paragraph at lines 23--23
+ []\OT1/cmr/bx/n/14.4 AGUST[]IN 
+ []
+
+
+Overfull \hbox (41.41666pt too wide) in paragraph at lines 23--23
+ \OT1/cmr/bx/n/14.4 CAR- 
+ []
+
+
+Overfull \hbox (30.89995pt too wide) in paragraph at lines 23--23
+ \OT1/cmr/bx/n/14.4 LOS 
+ []
+
+
+Overfull \hbox (61.2666pt too wide) in paragraph at lines 23--23
+ \OT1/cmr/bx/n/14.4 GODOY 
+ []
+
+
+Overfull \hbox (58.31668pt too wide) in paragraph at lines 23--23
+ \OT1/cmr/bx/n/14.4 N[]U[]NEZ 
+ []
+
+
+! LaTeX Error: Missing \begin{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.28     \noindent
+                  
+You're in trouble here.  Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+Overfull \hbox (8191.99998pt too wide) in paragraph at lines 28--33
+ [] 
+ []
+
+
+! LaTeX Error: \begin{document} ended by \end{titlepage}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.34 \end{titlepage}
+                    
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+)
+! Emergency stop.
+<*> 00_portada.tex
+                  
+*** (job aborted, no legal \end found)
+
+ 
+Here is how much of TeX's memory you used:
+ 40 strings out of 474222
+ 730 string characters out of 5748732
+ 1925975 words of memory out of 5000000
+ 22390 multiletter control sequences out of 15000+600000
+ 558972 words of font info for 39 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 24i,5n,24p,228b,165s stack positions out of 10000i,1000n,20000p,200000b,200000s
+!  ==> Fatal error occurred, no output PDF file produced!

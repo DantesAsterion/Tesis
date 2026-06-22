@@ -1,0 +1,43 @@
+
+\chapter{Antecedentes}
+
+
+\section{Exposición del Tema y Contexto Industrial}
+El diseño de sistemas embebidos para aviónica ha experimentado una evolución acelerada debido a la necesidad de procesar algoritmos de guiado, navegación y control (GNC) cada vez más complejos en vehículos no tripulados (UAV). Dentro de este panorama, la Dronecode Foundation —una organización sin fines de lucro alojada bajo la Linux Foundation— actúa como el organismo regulador y neutral que gestiona el ecosistema de PX4 Autopilot. PX4 es adoptado globalmente por empresas de defensa, logística aérea y agricultura de precisión, estimándose en más de un millón de dispositivos operativos en todo el mundo.
+
+Para soportar la carga matemática de herramientas críticas como el Filtro de Kalman Extendido (EKF2) o la cancelación de vibraciones por transformada rápida de Fourier (GyroFFT), las computadoras de vuelo industriales han adoptado de forma masiva los microcontroladores ARM Cortex-M7 de alto rendimiento, específicamente la línea STM32H7 de STMicroelectronics. El núcleo de la presente investigación se ubica en la capa física y de abstracción de hardware de estos procesadores, centrándose en el análisis de concurrencia dentro de la matriz de buses cuando interactúa con el sistema operativo en tiempo real NuttX.
+
+\section{Caso de Negocio y Justificación de la Investigación}
+Desde la perspectiva de la administración de proyectos y la gestión de la seguridad aérea, el desarrollo de este trabajo profesional se sustenta en un Caso de Negocio (\textit{Business Case}) crítico: la mitigación preventiva de riesgos catastróficos latentes en flotas globales. Un fallo de software en una computadora de vuelo convencional puede traducirse en la pérdida total de la aeronave, daños a terceros en tierra o la violación de espacios aéreos segregados.
+
+La justificación de la actividad radica en que, actualmente, el firmware comercial de PX4 mantiene una vulnerabilidad arquitectónica activa en 47 variantes de tarjetas de vuelo basadas en el chip STM32H7. El sistema operativo añade de forma anónima la memoria DTCM (Data Tightly Coupled Memory) al montículo general del kernel. Cuando el sistema asigna de manera aleatoria un \textit{buffer} en esta región y un periférico intenta realizar una transferencia por Acceso Directo a Memoria (DMA), el sistema colapsa de forma irreversible en pleno vuelo. Resolver este problema no es una simple mejora de código, sino una necesidad comercial e industrial para garantizar la continuidad operativa y la certificación de sistemas críticos de misión.
+
+\section{Evolución Tecnológica y Limitaciones Históricas}
+El origen de esta problemática es un efecto colateral de la migración tecnológica entre generaciones de silicio. En la arquitectura previa ARM Cortex-M4 (familia STM32F7), la región de memoria de acoplamiento estrecho era físicamente alcanzable por los motores de DMA general de forma nativa. Las configuraciones de software heredadas en PX4 asumieron que el STM32H7 mantendría el mismo comportamiento.
+
+Sin embargo, en el diseño del STM32H7, STMicroelectronics modificó la matriz de buses AHB/AXI. En esta arquitectura, el puerto de esclavos AHB de la DTCM está conectado de manera exclusiva al procesador y al Master DMA (MDMA). Los demás maestros de DMA (DMA1, DMA2, BDMA y el IDMA del periférico SDMMC) tienen prohibido el acceso físico a la dirección \texttt{0x20000000}. Al intentar realizar una transferencia, la matriz genera un error de bus que detiene el procesador. 
+
+Históricamente, la solución provisional implementada por algunos fabricantes de hardware consistió en activar la bandera \texttt{STM32H7\_DTCMEXCLUDE=y}. Si bien esto elimina el riesgo de colapso al excluir por completo la DTCM del mapa de memoria general, introduce una severa ineficiencia: los 128 KB de la RAM más rápida del sistema quedan completamente ociosos y desperdiciados. Como lección aprendida de intentos previos en la comunidad de código abierto, se determinó que la única solución viable es la creación de una capa intermedia de software (\textit{Opt-In Fast Pool}) que reserve esta memoria exclusivamente para variables que jamás interactúen con un canal de DMA.
+
+\section{Alcance y Limitaciones del Trabajo}
+El alcance de este proyecto comprende:
+\begin{itemize}
+    \item La modificación de los \textit{linker scripts} (\texttt{.lds}) del sistema operativo NuttX dentro del árbol de PX4 para aislar físicamente los 128 KB de la DTCM.
+    \item El desarrollo de un despachador dinámico de memoria rápido con soporte para alineación de datos (\texttt{memalign}) y un mecanismo de desbordamiento (\textit{fallback}) hacia la SRAM común.
+    \item La migración y reubicación de los módulos matemáticos EKF2 y GyroFFT dentro del nuevo espacio seguro.
+    \item La validación analítica y experimental del \textit{jitter} del lazo de control utilizando la tarjeta de desarrollo Nucleo-H753ZI en un entorno de banco de pruebas.
+\end{itemize}
+
+Como limitación explícita, este trabajo no abarca el rediseño del hardware ni la modificación de las máscaras de silicio del microcontrolador; las restricciones físicas de la matriz de buses se tratan como invariantes inmutables del problema. Asimismo, no se contemplan pruebas de vuelo real sobre una aeronave armada debido a restricciones normativas de seguridad, limitando la verificación al análisis forense de registros de CPU en hardware en el lazo.
+
+\section{Estructura General del Trabajo}
+La presente memoria técnico-académica se encuentra organizada de la siguiente manera:
+\begin{itemize}
+    \item \textbf{Capítulo 2 (Objetivo):} Define formalmente las metas cuantitativas, las métricas de varianza de tiempo y las condiciones de aceptación del proyecto.
+    \item \textbf{Capítulo 3 (Descripción de la situación actual):} Detalla el estado de vulnerabilidad del firmware, reproduciendo el vector de falla por IDMA en la tarjeta Nucleo.
+    \item \textbf{Capítulo 4 (Investigación documental):} Fundamenta las teorías de matrices de buses, la mecánica matemática del \textit{jitter} y las normas aeroespaciales aplicables.
+    \item \textbf{Capítulo 5 (Descripción de la situación futura):} Establece el modelado arquitectónico propuesto para el asignador seguro.
+    \item \textbf{Capítulo 6 (Desarrollo de propuesta e implementación):} Muestra el desarrollo e inyección del código embebido en C++.
+    \item \textbf{Capítulos 7 y 8 (Resultados y Análisis):} Presentan el modelado estadístico comparativo de los tiempos de ciclo y la demostración del determinismo temporal.
+    \item \textbf{Capítulo 9 (Conclusiones):} Cierra con el balance de cumplimiento de objetivos y las recomendaciones para futuras certificaciones.
+\end{itemize}
